@@ -25,6 +25,7 @@ MCP is an open protocol that standardizes how apps connect with AI models. As mo
 
 ### Production-Ready
 
+- [Bitpont MCP](https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/) - Hosted tools for looking up token pairs, comparing bridge routes and reading lending reserves. Includes transaction preparation and signed submission.
 - [Base-MCP](https://github.com/base/base-mcp) - A Model Context Protocol (MCP) server that provides onchain tools for AI applications like Claude Desktop and Cursor, allowing them to interact with the Base Network and Coinbase API.
 
 ### Experimental
